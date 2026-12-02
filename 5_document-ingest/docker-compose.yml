@@ -118,7 +118,7 @@ services:
       - lucenia-net
 #    command: >
 #      bash -c "if [ ! -d /usr/share/lucenia/plugins/ingest-attachment ]; then
-#        lucenia-plugin install --batch http://artifacts.lucenia.io/ingest-attachment/ingest-attachment-0.2.1.zip; 
+#        lucenia-plugin install --batch https://artifacts.lucenia.io/ingest-attachment/ingest-attachment-0.2.1.zip; 
 #      fi &&
 #      lucenia"
 
@@ -152,7 +152,7 @@ services:
       - lucenia-net
 #    command: >
 #      bash -c "if [ ! -d /usr/share/lucenia/plugins/ingest-attachment ]; then
-#        lucenia-plugin install --batch http://artifacts.lucenia.io/ingest-attachment/ingest-attachment-0.2.1.zip;
+#        lucenia-plugin install --batch https://artifacts.lucenia.io/ingest-attachment/ingest-attachment-0.2.1.zip;
 #      fi &&
 #      lucenia"
 
